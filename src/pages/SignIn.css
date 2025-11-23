@@ -1,0 +1,515 @@
+/* BASE */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* FULL PAGE BACKGROUND FIX */
+.signin-page {
+  background-image: url('/form-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  width: 600px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 20px;
+  box-shadow: 0px 8px 30px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+.form-header {
+  text-align: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-header h2 {
+  font-size: 2em;
+  color: #9932cc;
+  text-shadow: 2px 2px 3px rgba(0,0,0,0.3);
+}
+
+.gradient-style {
+  background: linear-gradient(to right, #2575fc, #f812f8);
+  color: white;
+  padding: 15px;
+  width: 600px;
+  margin-left: -25px;
+  border-radius: 15px 15px 0 0;
+  margin-top: -25px;
+}
+
+.gradient-style h2 {
+  color: #fff;
+  text-shadow: none;
+}
+
+/* BACK ARROW */
+.back-arrow {
+  position: absolute;
+  font-size: 28px;
+  left: 20px;
+  top: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+/* FORM GROUP */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 1em;
+}
+
+input:focus,
+select:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 0 3px rgba(37,117,252,0.25);
+  outline: none;
+}
+
+/* COUNTRY SELECT */
+.mobile-input-group {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  display: flex;
+  position: relative;
+}
+
+.country-code-select {
+  background: #f8f8f8;
+  padding: 12px;
+  border-right: 1px solid #ddd;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dropdown-box {
+  position: absolute;
+  background: #fff;
+  top: 60px;
+  left: 0;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+
+.dropdown-box div {
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.dropdown-box div:hover {
+  background: #eef4ff;
+}
+
+.mobile-input-group input {
+  flex: 1;
+  border: none;
+  padding: 12px;
+}
+
+/* OTP */
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.otp-input {
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  font-size: 1.4em;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.resend-text {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* HEALTH YES/NO + FRESHER/EXPERIENCED PILLS */
+.health-options {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.pill input {
+  display: none;
+}
+
+.pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+
+.pill.active {
+  border-color: transparent;
+  background: linear-gradient(to right, #2575fc, #6a11cb);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(37,117,252,.25);
+}
+
+/* SUBMIT / BUTTON */
+.action-button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(to right, #2575fc, #6a11cb);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2em;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background: linear-gradient(to right, #1a5ac7, #53119c);
+}
+
+/* FOOTER */
+.footer-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ---------- ANIMATION CSS ---------- */
+.otp-animate {
+  animation: dropOtp .35s ease forwards;
+}
+
+@keyframes dropOtp {
+  0% { opacity: 0; transform: translateY(-15px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.slide-left {
+  animation: slideLeft .35s ease forwards;
+}
+
+@keyframes slideLeft {
+  0% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-40px); }
+}
+
+.slide-right {
+  animation: slideRight .35s ease forwards;
+}
+
+@keyframes slideRight {
+  0% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(40px); }
+}
+
+.slide-enter {
+  animation: slideEnter .35s ease forwards;
+}
+
+@keyframes slideEnter {
+  0% { opacity: 0; transform: translateX(40px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* ---------- CUSTOM DROPDOWN (Personal + Residential) ---------- */
+.custom-dropdown {
+  position: relative;
+  overflow: visible !important;
+}
+
+.cd-selected {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fff;
+}
+
+.cd-menu {
+  position: absolute;
+  width: 100%;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+  margin-top: 6px;
+  z-index: 9999 !important;
+  overflow: hidden;
+}
+
+.cd-header {
+  padding: 12px;
+  background: linear-gradient(to right, #2575fc, #f812f8);
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: .2px;
+}
+
+/* Dropdown item + hover animation */
+.cd-item {
+  position: relative;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 1.05em;
+  border-bottom: 1px solid #eee;
+  transition: transform .18s ease, background .18s ease;
+  overflow: hidden;
+}
+
+.cd-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(37,117,252,0) 0%, rgba(37,117,252,.08) 40%, rgba(248,18,248,.10) 100%);
+  transform: translateX(-100%);
+  transition: transform .25s ease;
+}
+
+.cd-item:hover {
+  background: #f7faff;
+  transform: translateX(4px);
+}
+
+.cd-item:hover::before {
+  transform: translateX(0);
+}
+
+.cd-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  background: linear-gradient(180deg, #2575fc, #f812f8);
+  transition: width .22s ease;
+}
+
+.cd-item:hover::after {
+  width: 3px;
+}
+
+/* Dropdown opening animation */
+.animate-dropdown {
+  animation: dropdownOpen .25s ease;
+}
+
+@keyframes dropdownOpen {
+  0% { opacity: 0; transform: scale(.97) translateY(-6px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+/* ✅ Skill Row */
+.skill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* ✅ Skill Pill (Same look as .pill but controlled independently) */
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all .22s ease;
+  user-select: none;
+  background: #fff;
+  position: relative;
+}
+
+.skill-pill input {
+  display: none;
+}
+
+/* ✅ Hover Animation */
+.skill-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.10);
+  background: #f7faff;
+}
+
+/* ✅ Active Gradient Effect */
+.skill-pill.active {
+  background: linear-gradient(to right, #2575fc, #6a11cb);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 10px 24px rgba(37,117,252,.25);
+  transform: translateY(-2px);
+}
+
+/* ✅ Small left gradient line when active */
+.skill-pill.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 10px 0 0 10px;
+  background: linear-gradient(#fff, #fff);
+  opacity: 0.3;
+}
+/* 🔹 UPLOAD INFORMATION FORM (STEP 9) 🔹 */
+.upload-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.upload-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #aaa;
+  border-radius: 16px;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f9fafb 0%, #f0f0f0 100%);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+  border-color: #007bff;
+  background: linear-gradient(135deg, #eef6ff 0%, #ffffff 100%);
+}
+
+.upload-box input[type="file"] {
+  display: none;
+}
+
+.upload-icon {
+  font-size: 42px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.upload-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.upload-sub {
+  font-size: 14px;
+  color: #666;
+}
+
+.upload-filename {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 🔹 ABOUT YOURSELF TEXTAREA 🔹 */
+.form-group textarea {
+  width: 100%;
+  min-height: 90px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 15px;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+  resize: vertical;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+}
+
+/* 🔹 ACTION BUTTON STYLE MATCHING 🔹 */
+.action-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #007bff, #0056d6);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-button:hover {
+  background: linear-gradient(90deg, #0056d6, #003fa3);
+  transform: translateY(-2px);
+}
+
+/* 🔹 RESPONSIVE FIXES 🔹 */
+@media (max-width: 600px) {
+  .upload-box {
+    padding: 30px 15px;
+  }
+  .upload-title {
+    font-size: 16px;
+  }
+  .upload-sub {
+    font-size: 13px;
+  }
+}

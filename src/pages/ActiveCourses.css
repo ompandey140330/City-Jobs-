@@ -1,0 +1,124 @@
+/* RESET */
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+.courses-page {
+  padding: 40px 60px;
+  background: #fff;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  margin-top: -30px;
+  color: #222;
+}
+
+.courses-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: start;
+  margin-top: 50px;
+}
+.horixentallines{
+  margin-left: -70px;
+  margin-right: -70px;
+  height: 1px;
+  background-color: #000;
+}
+.course-card {
+  
+  width: 320px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: #4343436f solid 1px;
+  background: linear-gradient(90deg, #E1F3FF, #B8B5DC);
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.course-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background: #f4f4f4;
+}
+
+.course-content {
+  padding: 15px;
+}
+
+.course-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.course-time {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2e6eff;
+  margin-bottom: 8px;
+}
+
+.course-desc {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 8px;
+  background: linear-gradient(90deg, #2e6eff, #c285ff);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+.navbars {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:#ffffff;
+  padding: 18px 60px;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  margin-top: -60px;
+}
+.logos img { width: 130px; 
+margin-left: -65px;}
+.nav-links { list-style: none; display: flex; gap: 40px; }
+.nav-links li { 
+  font-weight: 500; 
+  cursor: pointer; 
+  margin: 20px;
+  transition: color .2s; 
+}
+.nav-links li:hover { color: #007bff; }
+.nav-actions { display: flex; align-items: center; gap: 14px; }
